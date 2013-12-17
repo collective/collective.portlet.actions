@@ -11,6 +11,11 @@
 
   <i18n:registerTranslations directory="locales"/>
 
+  <browser:resource
+      name="action_icon.gif"
+      file="action_icon.gif"
+      />
+
   <genericsetup:registerProfile
      name="default"
      title="Actions portlet"
